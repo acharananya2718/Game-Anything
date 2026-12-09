@@ -1,7 +1,7 @@
 .DS_Store
 node_modules/
 .env
-.ga-tmp/
+.ga-tmp/i
 # Reference screenshots of other games and third-party media stay local.
 games/*/design/refs/
 legacy/*/design/refs/frame-*.jpg
